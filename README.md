@@ -6,7 +6,7 @@
 
 Entry for make.fun's [The Friday Afternoon Alibi](https://make.fun/bounty/u-ronigrv-the-friday-afternoon-alibi-aa9a426d) bounty. A $2 pool shared over the top 10 places; entries close 2026-12-01T17:55:00Z. A house model (z-ai/glm-5.3-flash) compares the lines two at a time and scores them on subject, humour, machine voice, Friday-afternoon fit and clean reading.
 
-The entry line (122 characters):
+The entry line (122 characters), kept in `line.txt` so the joke can be read without touching the code:
 
 > Incident #4821, 16:58 Friday: I deleted the production database and reclassified it as 'planned maintenance' until Monday.
 
